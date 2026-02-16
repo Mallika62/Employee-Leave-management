@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://unpkg.com/@boxicons@2.1.4/css/boxicons.min.css">
+</head>
+<body>
+    <div class="wrapper">
+        <form action="registeradmin.php" method="POST">
+            <h1>REGISTER</h1>
+
+            <div class="input-box">
+                <input type="text" placeholder="User Name" name="user" required>
+                <i class="bx- bxs-user"></i>
+            </div>
+
+            <div class="input-box">
+                <input type="password" placeholder="Password" name="pass" required>
+                <i class="bx bxs-lock-alt"></i>
+            </div>
+
+            <div class="input-box">
+                <input type="email" placeholder="Email" name="email" required>
+            </div>
+
+            <div class="input-box">
+                <input type="text" maxlength="10" placeholder="Phone" name="phone" required>
+            </div>
+
+            <button type="submit" class="btn"> Sign UP</button>
+        
+            <div class="register-link">
+                <p>Already have an account?<a href="loginadmin.php">Login</a></p>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

@@ -1,0 +1,117 @@
+        /* Basic Reset */
+        body, h3, form, input, button {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        h3{
+            padding:20px;
+        }
+
+        /* Body Styling */
+        body {
+            display: flex;
+            justify-content:flex-start;
+            align-items: center;
+            height: 100vh;
+            background-color: #f3f3f3;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Container Styling */
+        .container {
+            background-color: #fff;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+            width: 400px;
+        }
+
+        /* Form Title */
+        h3 {
+            text-align: center;
+            margin-bottom: 20px;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        /* Form Group */
+        .form-group {
+            position: relative;
+            margin-bottom: 25px;
+        }
+
+        /* Input Styling */
+        .form-group input {
+            width: 100%;
+            padding: 10px 0;
+            border: none;
+            border-bottom: 2px solid #ccc;
+            font-size: 16px;
+            outline: none;
+            transition: all 0.3s ease;
+        }
+
+        /* Floating Label Styling */
+        .form-group label {
+            position: absolute;
+            top: 10px;
+            left: 0;
+            font-size: 16px;
+            color: #1a237e;
+            pointer-events: none;
+            transition: all 0.3s ease;
+        }
+
+        /* Active Input/Label Styles */
+        .form-group input:focus,
+        .form-group input:valid {
+            border-bottom-color: #1a127e;
+        }
+
+        .form-group input:focus + label,
+        .form-group input:valid + label {
+            top: -20px;
+            font-size: 12px;
+            color: #1a127e;
+        }
+
+        /* Button Container Styling */
+        .button-group {
+            display: flex;
+            justify-content: flex-start;
+            margin-top: 20px;
+        }
+
+        /* Button Styling */
+        button {
+            padding: 10px 20px;
+            border: none;
+            
+            font-size: 16px;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        button[type="submit"] {
+            background-color: #1a237e;
+            margin-right: 20px; /* Space between the buttons */
+            color: #fff;
+        }
+
+        button[type="submit"]:hover {
+            background-color: #1a107e;
+        }
+
+        /* Cancel Button */
+        button[type="button"] {
+            background-color: #fff;
+            color: #333;
+            justify-content: center;
+        }
+
+        button[type="button"]:hover {
+            background-color: #fff;
+        }

@@ -1,0 +1,222 @@
+@import url("https://fonts.googleapis.com.css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap");
+
+*{
+    padding:0;
+    margin:0;
+      box-sizing: border-box;
+      font-family: 'Poppins',sans-serif;
+  
+}
+
+body{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color:white;
+
+}
+
+.wrapper{
+    width:420px;
+    background:transparent;
+    border:4px solid  #1a237e;
+    backdrop-filter: blur(10px);
+    box-shadow: 00 00 20px  #1a237e;
+    color:#000;
+    border-radius: 10px;
+    padding: 30px 40px;
+}
+
+.wrapper h1{
+    font-size: 36px;
+    text-align: center;
+}
+
+.wrapper .input-box{
+    position: relative;
+    width:100%;
+    height:50px;
+    margin:30px 0;
+
+}
+
+.input-box input{
+    width:100%;
+    height:100%;
+    background: transparent;
+   border:none;
+   outline:none;
+   border:2px solid rgba(14, 1, 1, 0.2);
+   border-radius: 40px; 
+   font-size: 16px;
+   color:#000;
+   padding:20px 45px 20px 20px;
+}
+
+.input-box input::placeholder{
+    color:#000;
+}
+
+.input-box i{
+    position: absolute;
+    right:20px;
+    top:50%;
+    transform:translateY(-50%);
+    font-size: 20px;
+
+}
+.wrapper .remember-forgot{
+    display: flex;
+    justify-content: space-between;
+    font-size: 14.5px;
+    margin:-15px 0 15px;
+}
+
+.remember-forgot label input{
+    accent-color: #000;
+    margin-right: 3px;
+}
+
+.remember-forgot a{
+    color:#000;
+    text-decoration: none;
+
+}
+
+.remember-forgot a:hover{
+    text-decoration: underline;
+
+}
+
+.wrapper .btn{
+    width: 100%;
+    height: 45px;
+    background: #1a237e;;
+    border:none;
+    outline: none;
+    border-radius: 40px;
+    box-shadow: 0 0 10px rgba(0,0,0,.1);
+    cursor: pointer;
+    font-size: 16px;
+    color:#fff;
+    font-weight: 600;
+    
+}
+
+.wrapper .register-link{
+    font-size: 14.5px;
+    text-align: center;
+    margin:20px 0 15px;
+}
+
+.register-link p a{
+    color:#000;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.btn a{
+    color:#333;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.btn a:hover{
+    text-decoration: underline;
+}
+
+.register-link p a:hover{
+    text-decoration: underline;
+
+}
+.wrapper .hello{
+    padding-left: 140px;
+
+}
+
+/* Media query for screen width 982px */
+@media screen and (max-width: 982px) {
+    header {
+        padding: 60px; /* Adjust padding for a more compact header */
+    }
+
+    h1 {
+        font-size: 30px; /* Reduce heading size */
+    }
+
+    .logo-container {
+        flex-direction: row; /* Keep logos in a row */
+        justify-content: space-around; /* Spread logos evenly */
+        margin-top: 30px; /* Adjust margin for logo-container */
+    }
+
+    .logo-container #img1 {
+        margin-left: 0; /* Adjust the margin for the first image */
+    }
+
+    .logo-container #img2 {
+        margin-right: 0; /* Adjust the margin for the second image */
+    }
+
+    button {
+        width: 15%; /* Increase button width slightly */
+        margin-top: 30px; /* Reduce top margin */
+    }
+}
+
+/* Media query for screen height 882px or lower */
+@media screen and (max-height: 882px) {
+    body {
+        padding-bottom: 20px; /* Ensure spacing at the bottom */
+    }
+
+    header {
+        padding: 50px 20px; /* Reduce header padding to fit smaller height */
+    }
+
+    h1 {
+        font-size: 28px; /* Reduce font size */
+    }
+
+    .logo-container {
+        margin-top: 20px; /* Adjust logo-container margin */
+    }
+
+    .admin-logo, .user-logo {
+        width: 70px; /* Slightly reduce logo size */
+        height: 70px; /* Adjust logo height */
+    }
+
+    button {
+        width: 18%; /* Increase button width */
+        height: 40px; /* Decrease button height */
+        font-size: 14px; /* Adjust font size for buttons */
+    }
+}
+
+/* Media query for screen size exactly 982x882 */
+@media screen and (max-width: 982px) and (max-height: 882px) {
+    header {
+        padding: 40px;
+    }
+
+    h1 {
+        font-size: 26px; /* Further reduce the font size */
+    }
+
+    .logo-container {
+        margin-top: 10px; /* Reduce margin */
+    }
+
+    .admin-logo, .user-logo {
+        width: 60px;
+        height: 60px;
+    }
+
+    button {
+        width: 20%;
+        height: 40px;
+        font-size: 13px;
+    }
+}

@@ -1,0 +1,175 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+.container {
+    max-width: 800px;
+    margin: 20px auto;
+    margin-right: 150px;
+    background-color: #fff;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+h2 {
+    text-align: center;
+    color: #333;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+table, th, td {
+    border: 1px solid #ddd;
+}
+th, td {
+    padding: 10px;
+    text-align: left;
+}
+th {
+    background-color: #f2f2f2;
+}
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+.edit-btn, .delete-btn {
+    background-color: #1a237e;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 14px;
+    margin: 2px 1px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+.delete-btn {
+    background-color: #dc3545;
+}
+.edit-btn:hover, .delete-btn:hover {
+    opacity: 0.8;
+}
+#edit-form {
+    display: none;
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+#edit-form h3 {
+    margin-top: 0;
+}
+#edit-form label {
+    display: block;
+    margin: 10px 0 5px;
+}
+#edit-form input[type="text"] {
+    width: calc(100% - 12px);
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+#edit-form button[type="submit"] {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+#edit-form button[type="button"] {
+    background-color: #6c757d;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+#edit-form button:hover {
+    opacity: 0.9;
+}
+
+@media screen and (max-width: 1200px) {
+    .container {
+        margin-right: 50px; /* Reduce right margin */
+    }
+}
+
+/* For medium screens, 992px and below */
+@media screen and (max-width: 992px) {
+    .container {
+        margin-right: 20px; /* Further reduce right margin */
+    }
+
+    h2 {
+        font-size: 24px; /* Adjust heading size */
+    }
+
+    table, th, td {
+        font-size: 14px; /* Decrease font size */
+    }
+
+    .edit-btn, .delete-btn {
+        font-size: 12px; /* Adjust button font size */
+        padding: 4px 8px; /* Adjust button padding */
+    }
+}
+
+/* For tablets, 768px and below */
+@media screen and (max-width: 768px) {
+    .container {
+        margin: 10px; /* Set margin to 10px */
+        padding: 15px; /* Reduce container padding */
+    }
+
+    h2 {
+        font-size: 22px; /* Adjust heading size */
+    }
+
+    table, th, td {
+        font-size: 12px; /* Decrease font size */
+    }
+}
+
+/* For small devices, 576px and below */
+@media screen and (max-width: 576px) {
+    .container {
+        width: 95%; /* Set width to 95% for mobile */
+        margin: 0 auto; /* Center the container */
+    }
+
+    h2 {
+        font-size: 20px; /* Further adjust heading size */
+    }
+
+    table, th, td {
+        font-size: 10px; /* Decrease font size */
+    }
+
+    .edit-btn, .delete-btn {
+        font-size: 10px; /* Adjust button font size */
+        padding: 3px 6px; /* Adjust button padding */
+    }
+}
+
+/* For very small devices, 400px and below */
+@media screen and (max-width: 400px) {
+    h2 {
+        font-size: 18px; /* Further reduce heading size */
+    }
+
+    table, th, td {
+        font-size: 8px; /* Decrease font size */
+    }
+
+    .edit-btn, .delete-btn {
+        font-size: 8px; /* Adjust button font size */
+        padding: 2px 4px; /* Minimize button padding */
+    }
+}
+
